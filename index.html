@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Christmas 3D Memories</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main id="stage">
+    <canvas id="scene" width="1000" height="800" aria-label="Christmas 3D Memories"></canvas>
+    <div id="status">Đang khởi động…</div>
+    <video id="camera" autoplay playsinline muted></video>
+    <button id="startCamera" type="button">Bật camera</button>
+    <button id="soundButton" type="button">Bật nhạc</button>
+    <audio id="music" src="assets/music/christmas.ogg" loop preload="auto"></audio>
+  </main>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
